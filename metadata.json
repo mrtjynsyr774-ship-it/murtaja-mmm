@@ -1,0 +1,6 @@
+{
+  "name": "عيادة د. أحمد الموسوي | Vibrant Wellness",
+  "description": "عيادة د. أحمد الموسوي لطب وجراحة الفم والأسنان بتصميم الزجاج السائل ومجسم ثلاثي الأبعاد تفاعلي مع نظام حجز المواعيد ومتابعة الطابور.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
